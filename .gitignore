@@ -1,0 +1,18 @@
+# Node modules (frontend + backend)
+eduai-frontend/node_modules/
+eduai-backend/node_modules/
+
+# Environment files
+eduai-frontend/.env
+eduai-backend/.env
+
+# Build folders
+eduai-frontend/dist/
+eduai-frontend/build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
