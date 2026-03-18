@@ -1,8 +1,13 @@
 import axios from 'axios';
 
+const API = "https://education-ai-ixkc.onrender.com";
 const host = typeof window !== 'undefined' ? window.location.hostname : 'localhost';
 const DEFAULT_API_BASE = `http://${host}:5001/api`;
-const API_BASE = process.env.REACT_APP_API_URL || DEFAULT_API_BASE;
+const DEPLOY_API_BASE = `${API}/api`;
+const HOST_DEFAULT_API_BASE = host === 'localhost' || host === '127.0.0.1'
+  ? DEFAULT_API_BASE
+  : DEPLOY_API_BASE;
+const API_BASE = process.env.REACT_APP_API_URL || process.env.REACT_APP_API || HOST_DEFAULT_API_BASE;
 
 const api = axios.create({
   baseURL: API_BASE,
